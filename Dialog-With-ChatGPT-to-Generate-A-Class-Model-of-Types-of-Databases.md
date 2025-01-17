@@ -158,7 +158,8 @@ Database System Hierarchy
 The OWL code defining your hierarchy has been generated. It adheres to your request for clear subclass relationships and uses individuals for the leaf nodes. Let me know if you need further refinements or additional features!
 
 **I said:**
-I want to load this into Protege but I think there are some minor problems with the code. It won't parse. Would it help if I enter in Canvas a small example ontology on States so you can see the Turtle format that Protege expects
+I want to load this into Protege but I think there are some minor problems with the code. It won't parse. Would it help if I enter in Canvas a small example ontology on States so you can see the Turtle format that Protege expects  
+
 **ChatGPT said:**
 ChatGPT
 Yes, providing a small example ontology in Turtle format from Protege would be very helpful. I can then align the generated OWL code with the syntax and conventions Protege expects. Once you share the example, I can adjust the OWL code accordingly. Let me know when you're ready!
