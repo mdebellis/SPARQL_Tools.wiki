@@ -201,100 +201,101 @@ strengths: I'll research and draft concise strengths with references.
 weaknesses: I'll identify and articulate weaknesses along with source URLs.
 Share your ontology, and I’ll start expanding it with the new data while preserving the original content.
 
-**I then gave ChatGPT **
-@prefix : <http://example.com/database#> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix xml: <http://www.w3.org/XML/1998/namespace> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <http://example.com/database#> .
+_**I then gave ChatGPT the following example**_  
 
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology> rdf:type owl:Ontology .
+`@prefix : <http://example.com/database#> .`
+`@prefix owl: <http://www.w3.org/2002/07/owl#> .`
+`@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .`
+`@prefix xml: <http://www.w3.org/XML/1998/namespace> .`
+`@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .`
+`@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .`
+`@base <http://example.com/database#> .`
 
-#################################################################
-#    Annotation properties
-#################################################################
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology> rdf:type owl:Ontology .`
 
-###  http://purl.org/dc/terms/contributor
-<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+`#################################################################`
+`#    Annotation properties`
+`#################################################################`
 
-
-###  http://purl.org/dc/terms/created
-<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+`###  http://purl.org/dc/terms/contributor`
+`<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .`
 
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> rdf:type owl:AnnotationProperty .
+`###  http://purl.org/dc/terms/created`
+`<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .`
 
 
-#################################################################
-#    Object Properties
-#################################################################
-
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> rdf:type owl:ObjectProperty ;
-                                                                                  owl:inverseOf <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/is_Vendor_For> ;
-                                                                                  rdfs:domain <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Software_System> ;
-                                                                                  rdfs:range <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent> ;
-                                                                                  rdfs:label "has Vendor" .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> rdf:type owl:AnnotationProperty .`
 
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/is_Vendor_For
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/is_Vendor_For> rdf:type owl:ObjectProperty ;
-                                                                                     <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0002-8824-9577> ;
-                                                                                     <http://purl.org/dc/terms/created> "2025-01-02T21:40:18Z"^^xsd:dateTime ;
-                                                                                     rdfs:label "is Vendor For" .
+`#################################################################`
+`#    Object Properties`
+`#################################################################`
+
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> rdf:type owl:ObjectProperty ;`
+                                                                                  `owl:inverseOf <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/is_Vendor_For> ;`
+                                                                                  `rdfs:domain <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Software_System> ;`
+                                                                                  `rdfs:range <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent> ;`
+                                                                                  `rdfs:label "has Vendor" .`
 
 
-#################################################################
-#    Data properties
-#################################################################
-
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> rdf:type owl:DatatypeProperty ;
-                                                                                             rdfs:label "ranking on DB-Engines" .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/is_Vendor_For`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/is_Vendor_For> rdf:type owl:ObjectProperty ;`
+                                                                                     `<http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0002-8824-9577> ;`
+                                                                                     `<http://purl.org/dc/terms/created> "2025-01-02T21:40:18Z"^^xsd:dateTime ;`
+                                                                                     `rdfs:label "is Vendor For" .`
 
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> rdf:type owl:DatatypeProperty ;
-                                                                                 rdfs:label "strengths" .
+`#################################################################`
+`#    Data properties`
+`#################################################################`
+
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> rdf:type owl:DatatypeProperty ;`
+                                                                                             `rdfs:label "ranking on DB-Engines" .`
 
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> rdf:type owl:DatatypeProperty ;
-                                                                                  rdfs:label "weaknesses" .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> rdf:type owl:DatatypeProperty ;`
+                                                                                 `rdfs:label "strengths" .`
 
 
-#################################################################
-#    Classes
-#################################################################
-
-###  http://purl.obolibrary.org/obo/Organization
-<http://purl.obolibrary.org/obo/Organization> rdf:type owl:Class ;
-                                              rdfs:subClassOf <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent> ;
-                                              <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0002-8824-9577> ;
-                                              <http://purl.org/dc/terms/created> "2025-01-02T21:28:54Z"^^xsd:dateTime .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> rdf:type owl:DatatypeProperty ;`
+                                                                                  `rdfs:label "weaknesses" .`
 
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent> rdf:type owl:Class ;
-                                                                             rdfs:label "Agent" .
-_**Note from Michael: Many classes deleted to make thread easier to read**_
+`#################################################################`
+`#    Classes`
+`#################################################################`
+
+`###  http://purl.obolibrary.org/obo/Organization`
+`<http://purl.obolibrary.org/obo/Organization> rdf:type owl:Class ;`
+                                              `rdfs:subClassOf <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent> ;`
+                                              `<http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0002-8824-9577> ;`
+                                              `<http://purl.org/dc/terms/created> "2025-01-02T21:28:54Z"^^xsd:dateTime .`
 
 
-#################################################################
-#    Individuals
-#################################################################
-
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph> rdf:type owl:NamedIndividual ,
-_**Note from Michael: Many Instances Deleted to make this thread easier to read. The important point is that ChatGPT kept failing to insert all the new information when it tried to regenerate a new ontology**_                                                                                            
-                                                                                      <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://www.tigergraph.com" ;
-                                                                                      rdfs:label "TigerGraph Inc." .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Agent> rdf:type owl:Class ;`
+                                                                             `rdfs:label "Agent" .`
+`_**Note from Michael: Many classes deleted to make thread easier to read**_`
 
 
-###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
+`#################################################################`
+`#    Individuals`
+`#################################################################`
+
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph> rdf:type owl:NamedIndividual ,`
+`_**Note from Michael: Many Instances Deleted to make this thread easier to read. The important point is that ChatGPT kept failing to insert all the new information when it tried to regenerate a new ontology**_                                                                                            `
+                                                                                      `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://www.tigergraph.com" ;`
+                                                                                      `rdfs:label "TigerGraph Inc." .`
+
+
+`###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi`
   
 
 **ChatGPT said:**
@@ -404,47 +405,48 @@ Edited
 The document has been updated to include comprehensive details for all individuals. Let me know if you'd like me to verify any specific instances or add further refinements!
 
 **I said:**
-no luck, still just a few individuals at the end where there should be approximately 30+ Here is the last part of the file with the individuals:
-#################################################################
-#    Individuals
-#################################################################
+no luck, still just a few individuals at the end where there should be approximately 30+ Here is the last part of the file with the individuals:  
 
-### Updated Individuals with additional properties
+`#################################################################`
+`#    Individuals`
+`#################################################################`
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph> rdf:type owl:NamedIndividual ,
-                                                                                             <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/RDF_OWL> ;
-                                                                                    <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Franz_Inc> ;
-                                                                                    <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> "51" ;
-                                                                                    <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/" ;
-                                                                                    <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/" ;
-                                                                                    <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://franz.com" ;
-                                                                                    rdfs:label "AllegroGraph" .
+`### Updated Individuals with additional properties`
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/MongoDB
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/MongoDB> rdf:type owl:NamedIndividual ,
-                                                                                          <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Document> ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/MongoDB_Inc> ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> "5" ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> "Flexible schema design, high scalability, and strong community support. https://www.mongodb.com/" ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> "Lacks support for complex transactions; potential consistency issues in certain scenarios. https://www.mongodb.com/" ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://www.mongodb.com/" ;
-                                                                                 rdfs:label "MongoDB" .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/AllegroGraph> rdf:type owl:NamedIndividual ,`
+                                                                                             `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/RDF_OWL> ;`
+                                                                                    `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Franz_Inc> ;`
+                                                                                    `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> "51" ;`
+                                                                                    `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/" ;`
+                                                                                    `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/" ;`
+                                                                                    `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://franz.com" ;`
+                                                                                    `rdfs:label "AllegroGraph" .`
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Cassandra
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Cassandra> rdf:type owl:NamedIndividual ,
-                                                                                              <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Columnar> ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Apache> ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> "12" ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> "Highly scalable and optimized for high write loads. https://cassandra.apache.org/" ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/" ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://cassandra.apache.org/" ;
-                                                                                 rdfs:label "Cassandra" .
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/MongoDB`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/MongoDB> rdf:type owl:NamedIndividual ,`
+                                                                                          `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Document> ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/MongoDB_Inc> ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> "5" ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> "Flexible schema design, high scalability, and strong community support. https://www.mongodb.com/" ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> "Lacks support for complex transactions; potential consistency issues in certain scenarios. https://www.mongodb.com/" ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://www.mongodb.com/" ;`
+                                                                                 `rdfs:label "MongoDB" .`
 
-###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Neo4j
-<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Neo4j> rdf:type owl:NamedIndividual ,
-                                                                                          <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Property_Graph> ;
-                                                                                 <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Neo4
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Cassandra`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Cassandra> rdf:type owl:NamedIndividual ,`
+                                                                                              `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Columnar> ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Apache> ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/ranking_on-db-engines> "12" ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/strengths> "Highly scalable and optimized for high write loads. https://cassandra.apache.org/" ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/weaknesses> "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/" ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/url> "https://cassandra.apache.org/" ;`
+                                                                                 `rdfs:label "Cassandra" .`
+
+`###  http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Neo4j`
+`<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Neo4j> rdf:type owl:NamedIndividual ,`
+                                                                                          `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Property_Graph> ;`
+                                                                                 `<http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/has_Vendor> <http://www.semanticweb.org/mdebe/ontologies/2025/0/database_ontology/Neo4`
   
 
 **ChatGPT said:**
