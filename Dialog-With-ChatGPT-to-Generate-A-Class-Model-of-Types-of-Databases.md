@@ -165,7 +165,8 @@ ChatGPT
 Yes, providing a small example ontology in Turtle format from Protege would be very helpful. I can then align the generated OWL code with the syntax and conventions Protege expects. Once you share the example, I can adjust the OWL code accordingly. Let me know when you're ready!
 
 **I said:**
-I entered a small Protege turtle file at the right. I took out all the properties and just left the classes and individuals. Can you follow that format? 
+I entered a small Protege turtle file at the right. I took out all the properties and just left the classes and individuals. Can you follow that format?  
+ 
 **ChatGPT said:**
 ChatGPT
 Commented
