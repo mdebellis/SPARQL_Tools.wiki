@@ -776,102 +776,102 @@ Here is the complete SPARQL query for all the instances of databases that requir
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # AllegroGraph
-    :AllegroGraph rdf:type owl:NamedIndividual, :RDF_OWL ;
-        :has_Vendor :Franz_Inc ;
-        :ranking_on-db-engines 51^^xsd:integer ;
-        :strengths "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/"^^xsd:string ;
-        :weaknesses "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/"^^xsd:string ;
-        :url "https://franz.com"^^xsd:string ;
-        rdfs:label "AllegroGraph" .
+`INSERT DATA {`
+    `# AllegroGraph`
+    `:AllegroGraph rdf:type owl:NamedIndividual, :RDF_OWL ;`
+        `:has_Vendor :Franz_Inc ;`
+        `:ranking_on-db-engines 51^^xsd:integer ;`
+        `:strengths "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/"^^xsd:string ;`
+        `:weaknesses "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/"^^xsd:string ;`
+        `:url "https://franz.com"^^xsd:string ;`
+        `rdfs:label "AllegroGraph" .`
 
-    # MongoDB
-    :MongoDB rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :MongoDB_Inc ;
-        :ranking_on-db-engines 5^^xsd:integer ;
-        :strengths "Flexible schema design, high scalability, and strong community support. https://www.mongodb.com/"^^xsd:string ;
-        :weaknesses "Lacks support for complex transactions; potential consistency issues in certain scenarios. https://www.mongodb.com/"^^xsd:string ;
-        :url "https://www.mongodb.com/"^^xsd:string ;
-        rdfs:label "MongoDB" .
+    `# MongoDB`
+    `:MongoDB rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :MongoDB_Inc ;`
+        `:ranking_on-db-engines 5^^xsd:integer ;`
+        `:strengths "Flexible schema design, high scalability, and strong community support. https://www.mongodb.com/"^^xsd:string ;`
+        `:weaknesses "Lacks support for complex transactions; potential consistency issues in certain scenarios. https://www.mongodb.com/"^^xsd:string ;`
+        `:url "https://www.mongodb.com/"^^xsd:string ;`
+        `rdfs:label "MongoDB" .`
 
-    # Cassandra
-    :Cassandra rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 12^^xsd:integer ;
-        :strengths "Highly scalable and optimized for high write loads. https://cassandra.apache.org/"^^xsd:string ;
-        :weaknesses "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/"^^xsd:string ;
-        :url "https://cassandra.apache.org/"^^xsd:string ;
-        rdfs:label "Cassandra" .
+    `# Cassandra`
+    `:Cassandra rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 12^^xsd:integer ;`
+        `:strengths "Highly scalable and optimized for high write loads. https://cassandra.apache.org/"^^xsd:string ;`
+        `:weaknesses "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/"^^xsd:string ;`
+        `:url "https://cassandra.apache.org/"^^xsd:string ;`
+        `rdfs:label "Cassandra" .`
 
-    # Neo4j
-    :Neo4j rdf:type owl:NamedIndividual, :Property_Graph ;
-        :has_Vendor :Neo4j_Inc ;
-        :ranking_on-db-engines 21^^xsd:integer ;
-        :strengths "Leading graph database with robust querying capabilities for complex relational data. https://neo4j.com/"^^xsd:string ;
-        :weaknesses "Can be resource-intensive; may require specialized knowledge for optimization. https://neo4j.com/"^^xsd:string ;
-        :url "https://neo4j.com/"^^xsd:string ;
-        rdfs:label "Neo4j" .
+    `# Neo4j`
+    `:Neo4j rdf:type owl:NamedIndividual, :Property_Graph ;`
+        `:has_Vendor :Neo4j_Inc ;`
+        `:ranking_on-db-engines 21^^xsd:integer ;`
+        `:strengths "Leading graph database with robust querying capabilities for complex relational data. https://neo4j.com/"^^xsd:string ;`
+        `:weaknesses "Can be resource-intensive; may require specialized knowledge for optimization. https://neo4j.com/"^^xsd:string ;`
+        `:url "https://neo4j.com/"^^xsd:string ;`
+        `rdfs:label "Neo4j" .`
 
-    # Couchbase
-    :Couchbase rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :Couchbase_Inc ;
-        :ranking_on-db-engines 27^^xsd:integer ;
-        :strengths "High performance with integrated caching; suitable for real-time applications. https://www.couchbase.com/"^^xsd:string ;
-        :weaknesses "Complex setup and maintenance; may require significant resources for scaling. https://www.couchbase.com/"^^xsd:string ;
-        :url "https://www.couchbase.com/"^^xsd:string ;
-        rdfs:label "Couchbase" .
+    `# Couchbase`
+    `:Couchbase rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :Couchbase_Inc ;`
+        `:ranking_on-db-engines 27^^xsd:integer ;`
+        `:strengths "High performance with integrated caching; suitable for real-time applications. https://www.couchbase.com/"^^xsd:string ;`
+        `:weaknesses "Complex setup and maintenance; may require significant resources for scaling. https://www.couchbase.com/"^^xsd:string ;`
+        `:url "https://www.couchbase.com/"^^xsd:string ;`
+        `rdfs:label "Couchbase" .`
 
-    # DynamoDB
-    :DynamoDB rdf:type owl:NamedIndividual, :Key_Value ;
-        :has_Vendor :Amazon ;
-        :ranking_on-db-engines 15^^xsd:integer ;
-        :strengths "Fast and fully managed key-value and document database for internet-scale applications. https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        :weaknesses "Limited querying capabilities compared to traditional databases. https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        :url "https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        rdfs:label "DynamoDB" .
+    `# DynamoDB`
+    `:DynamoDB rdf:type owl:NamedIndividual, :Key_Value ;`
+        `:has_Vendor :Amazon ;`
+        `:ranking_on-db-engines 15^^xsd:integer ;`
+        `:strengths "Fast and fully managed key-value and document database for internet-scale applications. https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `:weaknesses "Limited querying capabilities compared to traditional databases. https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `:url "https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `rdfs:label "DynamoDB" .`
 
-    # Redis
-    :Redis rdf:type owl:NamedIndividual, :Key_Value ;
-        :has_Vendor :Redis_Labs ;
-        :ranking_on-db-engines 6^^xsd:integer ;
-        :strengths "Extremely fast in-memory data store; supports various data structures. https://redis.io/"^^xsd:string ;
-        :weaknesses "Data persistence can be challenging; limited querying capabilities compared to traditional databases. https://redis.io/"^^xsd:string ;
-        :url "https://redis.io/"^^xsd:string ;
-        rdfs:label "Redis" .
+    `# Redis`
+    `:Redis rdf:type owl:NamedIndividual, :Key_Value ;`
+        `:has_Vendor :Redis_Labs ;`
+        `:ranking_on-db-engines 6^^xsd:integer ;`
+        `:strengths "Extremely fast in-memory data store; supports various data structures. https://redis.io/"^^xsd:string ;`
+        `:weaknesses "Data persistence can be challenging; limited querying capabilities compared to traditional databases. https://redis.io/"^^xsd:string ;`
+        `:url "https://redis.io/"^^xsd:string ;`
+        `rdfs:label "Redis" .`
 
-    # Snowflake
-    :Snowflake rdf:type owl:NamedIndividual, :Distributed_Relational ;
-        :has_Vendor :Snowflake_Inc ;
-        :ranking_on-db-engines 7^^xsd:integer ;
-        :strengths "Cloud-native data platform with seamless scaling and advanced analytics features. https://www.snowflake.com/"^^xsd:string ;
-        :weaknesses "Dependency on cloud infrastructure; potential latency issues with large data transfers. https://www.snowflake.com/"^^xsd:string ;
-        :url "https://www.snowflake.com/"^^xsd:string ;
-        rdfs:label "Snowflake" .
+    `# Snowflake`
+    `:Snowflake rdf:type owl:NamedIndividual, :Distributed_Relational ;`
+        `:has_Vendor :Snowflake_Inc ;`
+        `:ranking_on-db-engines 7^^xsd:integer ;`
+        `:strengths "Cloud-native data platform with seamless scaling and advanced analytics features. https://www.snowflake.com/"^^xsd:string ;`
+        `:weaknesses "Dependency on cloud infrastructure; potential latency issues with large data transfers. https://www.snowflake.com/"^^xsd:string ;`
+        `:url "https://www.snowflake.com/"^^xsd:string ;`
+        `rdfs:label "Snowflake" .`
 
-    # GraphDB
-    :GraphDB rdf:type owl:NamedIndividual, :RDF_OWL ;
-        :has_Vendor :Ontotext ;
-        :ranking_on-db-engines 55^^xsd:integer ;
-        :strengths "Semantic graph database optimized for linked data and RDF/OWL operations. https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        :weaknesses "Limited scalability for very large datasets. https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        :url "https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        rdfs:label "GraphDB" .
+    `# GraphDB`
+    `:GraphDB rdf:type owl:NamedIndividual, :RDF_OWL ;`
+        `:has_Vendor :Ontotext ;`
+        `:ranking_on-db-engines 55^^xsd:integer ;`
+        `:strengths "Semantic graph database optimized for linked data and RDF/OWL operations. https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `:weaknesses "Limited scalability for very large datasets. https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `:url "https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `rdfs:label "GraphDB" .`
 
-    # HBase
-    :HBase rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 20^^xsd:integer ;
-        :strengths "Scalable and designed for big data workloads. https://hbase.apache.org/"^^xsd:string ;
-        :weaknesses "Limited SQL support and requires expertise in distributed systems. https://hbase.apache.org/"^^xsd:string ;
-        :url "https://hbase.apache.org/"^^xsd:string ;
-        rdfs:label "HBase" .
-}
+    `# HBase`
+    `:HBase rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 20^^xsd:integer ;`
+        `:strengths "Scalable and designed for big data workloads. https://hbase.apache.org/"^^xsd:string ;`
+        `:weaknesses "Limited SQL support and requires expertise in distributed systems. https://hbase.apache.org/"^^xsd:string ;`
+        `:url "https://hbase.apache.org/"^^xsd:string ;`
+        `rdfs:label "HBase" .`
+`}`
 Key Points:
 All known instances of Database and its subclasses (e.g., Cassandra, Neo4j, HBase, etc.) are included.
 Each instance has complete properties (url, ranking_on-db-engines, strengths, weaknesses) with appropriate values.
@@ -909,104 +909,104 @@ Here is a complete SPARQL query for all the specified instances, adding the miss
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # Apache Hive
-    :Apache_Hive rdf:type owl:NamedIndividual, :Distributed_Relational ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 31^^xsd:integer ;
-        :strengths "SQL-based data warehouse infrastructure, highly scalable. https://hive.apache.org/"^^xsd:string ;
-        :weaknesses "Performance limited compared to dedicated OLAP solutions. https://hive.apache.org/"^^xsd:string ;
-        :url "https://hive.apache.org/"^^xsd:string ;
-        rdfs:label "Apache Hive" .
+`INSERT DATA {`
+    `# Apache Hive`
+    `:Apache_Hive rdf:type owl:NamedIndividual, :Distributed_Relational ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 31^^xsd:integer ;`
+        `:strengths "SQL-based data warehouse infrastructure, highly scalable. https://hive.apache.org/"^^xsd:string ;`
+        `:weaknesses "Performance limited compared to dedicated OLAP solutions. https://hive.apache.org/"^^xsd:string ;`
+        `:url "https://hive.apache.org/"^^xsd:string ;`
+        `rdfs:label "Apache Hive" .`
 
-    # Google BigQuery
-    :Google_BigQuery rdf:type owl:NamedIndividual, :Distributed_Relational ;
-        :has_Vendor :Google ;
-        :ranking_on-db-engines 10^^xsd:integer ;
-        :strengths "Fully managed, serverless data warehouse with real-time analytics and scalable architecture. https://cloud.google.com/bigquery"^^xsd:string ;
-        :weaknesses "Pricing can be complex; performance may vary with very large datasets. https://cloud.google.com/bigquery"^^xsd:string ;
-        :url "https://cloud.google.com/bigquery"^^xsd:string ;
-        rdfs:label "Google BigQuery" .
+    `# Google BigQuery`
+    `:Google_BigQuery rdf:type owl:NamedIndividual, :Distributed_Relational ;`
+        `:has_Vendor :Google ;`
+        `:ranking_on-db-engines 10^^xsd:integer ;`
+        `:strengths "Fully managed, serverless data warehouse with real-time analytics and scalable architecture. https://cloud.google.com/bigquery"^^xsd:string ;`
+        `:weaknesses "Pricing can be complex; performance may vary with very large datasets. https://cloud.google.com/bigquery"^^xsd:string ;`
+        `:url "https://cloud.google.com/bigquery"^^xsd:string ;`
+        `rdfs:label "Google BigQuery" .`
 
-    # Google BigTable
-    :Google_BigTable rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Google ;
-        :ranking_on-db-engines 22^^xsd:integer ;
-        :strengths "High-throughput database for structured data, optimized for large workloads. https://cloud.google.com/bigtable"^^xsd:string ;
-        :weaknesses "Limited SQL support; designed for specific use cases. https://cloud.google.com/bigtable"^^xsd:string ;
-        :url "https://cloud.google.com/bigtable"^^xsd:string ;
-        rdfs:label "Google BigTable" .
+    `# Google BigTable`
+    `:Google_BigTable rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Google ;`
+        `:ranking_on-db-engines 22^^xsd:integer ;`
+        `:strengths "High-throughput database for structured data, optimized for large workloads. https://cloud.google.com/bigtable"^^xsd:string ;`
+        `:weaknesses "Limited SQL support; designed for specific use cases. https://cloud.google.com/bigtable"^^xsd:string ;`
+        `:url "https://cloud.google.com/bigtable"^^xsd:string ;`
+        `rdfs:label "Google BigTable" .`
 
-    # AllegroGraph
-    :AllegroGraph rdf:type owl:NamedIndividual, :RDF_OWL ;
-        :has_Vendor :Franz_Inc ;
-        :ranking_on-db-engines 51^^xsd:integer ;
-        :strengths "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/"^^xsd:string ;
-        :weaknesses "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/"^^xsd:string ;
-        :url "https://franz.com"^^xsd:string ;
-        rdfs:label "AllegroGraph" .
+    `# AllegroGraph`
+    `:AllegroGraph rdf:type owl:NamedIndividual, :RDF_OWL ;`
+        `:has_Vendor :Franz_Inc ;`
+        `:ranking_on-db-engines 51^^xsd:integer ;`
+        `:strengths "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/"^^xsd:string ;`
+        `:weaknesses "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/"^^xsd:string ;`
+        `:url "https://franz.com"^^xsd:string ;`
+        `rdfs:label "AllegroGraph" .`
 
-    # ArangoDB
-    :ArangoDB rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :ArangoDB_Inc ;
-        :ranking_on-db-engines 49^^xsd:integer ;
-        :strengths "Multi-model database supporting graph, document, and key-value data. https://www.arangodb.com/"^^xsd:string ;
-        :weaknesses "Smaller community support compared to major NoSQL players. https://www.arangodb.com/"^^xsd:string ;
-        :url "https://www.arangodb.com/"^^xsd:string ;
-        rdfs:label "ArangoDB" .
+    `# ArangoDB`
+    `:ArangoDB rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :ArangoDB_Inc ;`
+        `:ranking_on-db-engines 49^^xsd:integer ;`
+        `:strengths "Multi-model database supporting graph, document, and key-value data. https://www.arangodb.com/"^^xsd:string ;`
+        `:weaknesses "Smaller community support compared to major NoSQL players. https://www.arangodb.com/"^^xsd:string ;`
+        `:url "https://www.arangodb.com/"^^xsd:string ;`
+        `rdfs:label "ArangoDB" .`
 
-    # Cassandra
-    :Cassandra rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 12^^xsd:integer ;
-        :strengths "Highly scalable and optimized for high write loads. https://cassandra.apache.org/"^^xsd:string ;
-        :weaknesses "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/"^^xsd:string ;
-        :url "https://cassandra.apache.org/"^^xsd:string ;
-        rdfs:label "Cassandra" .
+    `# Cassandra`
+    `:Cassandra rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 12^^xsd:integer ;`
+        `:strengths "Highly scalable and optimized for high write loads. https://cassandra.apache.org/"^^xsd:string ;`
+        `:weaknesses "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/"^^xsd:string ;`
+        `:url "https://cassandra.apache.org/"^^xsd:string ;`
+        `rdfs:label "Cassandra" .`
 
-    # CosmosDB
-    :CosmosDB rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :Microsoft ;
-        :ranking_on-db-engines 18^^xsd:integer ;
-        :strengths "Globally distributed multi-model database with strong availability. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;
-        :weaknesses "High pricing for large-scale deployments. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;
-        :url "https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;
-        rdfs:label "CosmosDB" .
+    `# CosmosDB`
+    `:CosmosDB rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :Microsoft ;`
+        `:ranking_on-db-engines 18^^xsd:integer ;`
+        `:strengths "Globally distributed multi-model database with strong availability. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;`
+        `:weaknesses "High pricing for large-scale deployments. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;`
+        `:url "https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;`
+        `rdfs:label "CosmosDB" .`
 
-    # Couchbase
-    :Couchbase rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :Couchbase_Inc ;
-        :ranking_on-db-engines 27^^xsd:integer ;
-        :strengths "High performance with integrated caching; suitable for real-time applications. https://www.couchbase.com/"^^xsd:string ;
-        :weaknesses "Complex setup and maintenance; may require significant resources for scaling. https://www.couchbase.com/"^^xsd:string ;
-        :url "https://www.couchbase.com/"^^xsd:string ;
-        rdfs:label "Couchbase" .
+    `# Couchbase`
+    `:Couchbase rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :Couchbase_Inc ;`
+        `:ranking_on-db-engines 27^^xsd:integer ;`
+        `:strengths "High performance with integrated caching; suitable for real-time applications. https://www.couchbase.com/"^^xsd:string ;`
+        `:weaknesses "Complex setup and maintenance; may require significant resources for scaling. https://www.couchbase.com/"^^xsd:string ;`
+        `:url "https://www.couchbase.com/"^^xsd:string ;`
+        `rdfs:label "Couchbase" .`
 
-    # DynamoDB
-    :DynamoDB rdf:type owl:NamedIndividual, :Key_Value ;
-        :has_Vendor :Amazon ;
-        :ranking_on-db-engines 15^^xsd:integer ;
-        :strengths "Fast and fully managed key-value and document database for internet-scale applications. https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        :weaknesses "Limited querying capabilities compared to traditional databases. https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        :url "https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        rdfs:label "DynamoDB" .
+    `# DynamoDB`
+    `:DynamoDB rdf:type owl:NamedIndividual, :Key_Value ;`
+        `:has_Vendor :Amazon ;`
+        `:ranking_on-db-engines 15^^xsd:integer ;`
+        `:strengths "Fast and fully managed key-value and document database for internet-scale applications. https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `:weaknesses "Limited querying capabilities compared to traditional databases. https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `:url "https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `rdfs:label "DynamoDB" .`
 
-    # MySQL
-    :MySQL rdf:type owl:NamedIndividual, :Relational ;
-        :has_Vendor :Oracle_Corporation ;
-        :ranking_on-db-engines 2^^xsd:integer ;
-        :strengths "Reliable and widely used relational database with extensive community support. https://www.mysql.com/"^^xsd:string ;
-        :weaknesses "Lags behind in some enterprise features compared to PostgreSQL. https://www.mysql.com/"^^xsd:string ;
-        :url "https://www.mysql.com/"^^xsd:string ;
-        rdfs:label "MySQL" .
+    `# MySQL`
+    `:MySQL rdf:type owl:NamedIndividual, :Relational ;`
+        `:has_Vendor :Oracle_Corporation ;`
+        `:ranking_on-db-engines 2^^xsd:integer ;`
+        `:strengths "Reliable and widely used relational database with extensive community support. https://www.mysql.com/"^^xsd:string ;`
+        `:weaknesses "Lags behind in some enterprise features compared to PostgreSQL. https://www.mysql.com/"^^xsd:string ;`
+        `:url "https://www.mysql.com/"^^xsd:string ;`
+        `rdfs:label "MySQL" .`
 
-    # Remaining entries...
-}
+    `# Remaining entries...`
+`}`
 This query handles most of the specified instances with their respective properties. If additional instances remain, let me know, and I’ll finalize the remaining sections!
 
 **I said:**
@@ -1044,122 +1044,122 @@ SPARQL Query: First Chunk
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # Apache Hive
-    :Apache_Hive rdf:type owl:NamedIndividual, :Distributed_Relational ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 31^^xsd:integer ;
-        :strengths "SQL-based data warehouse infrastructure, highly scalable. https://hive.apache.org/"^^xsd:string ;
-        :weaknesses "Performance limited compared to dedicated OLAP solutions. https://hive.apache.org/"^^xsd:string ;
-        :url "https://hive.apache.org/"^^xsd:string ;
-        rdfs:label "Apache Hive" .
+`INSERT DATA {`
+    `# Apache Hive`
+    `:Apache_Hive rdf:type owl:NamedIndividual, :Distributed_Relational ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 31^^xsd:integer ;`
+        `:strengths "SQL-based data warehouse infrastructure, highly scalable. https://hive.apache.org/"^^xsd:string ;`
+        `:weaknesses "Performance limited compared to dedicated OLAP solutions. https://hive.apache.org/"^^xsd:string ;`
+        `:url "https://hive.apache.org/"^^xsd:string ;`
+        `rdfs:label "Apache Hive" .`
 
-    # Google BigQuery
-    :Google_BigQuery rdf:type owl:NamedIndividual, :Distributed_Relational ;
-        :has_Vendor :Google ;
-        :ranking_on-db-engines 10^^xsd:integer ;
-        :strengths "Fully managed, serverless data warehouse with real-time analytics and scalable architecture. https://cloud.google.com/bigquery"^^xsd:string ;
-        :weaknesses "Pricing can be complex; performance may vary with very large datasets. https://cloud.google.com/bigquery"^^xsd:string ;
-        :url "https://cloud.google.com/bigquery"^^xsd:string ;
-        rdfs:label "Google BigQuery" .
+    `# Google BigQuery`
+    `:Google_BigQuery rdf:type owl:NamedIndividual, :Distributed_Relational ;`
+        `:has_Vendor :Google ;`
+        `:ranking_on-db-engines 10^^xsd:integer ;`
+        `:strengths "Fully managed, serverless data warehouse with real-time analytics and scalable architecture. https://cloud.google.com/bigquery"^^xsd:string ;`
+        `:weaknesses "Pricing can be complex; performance may vary with very large datasets. https://cloud.google.com/bigquery"^^xsd:string ;`
+        `:url "https://cloud.google.com/bigquery"^^xsd:string ;`
+        `rdfs:label "Google BigQuery" .`
 
-    # Google BigTable
-    :Google_BigTable rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Google ;
-        :ranking_on-db-engines 22^^xsd:integer ;
-        :strengths "High-throughput database for structured data, optimized for large workloads. https://cloud.google.com/bigtable"^^xsd:string ;
-        :weaknesses "Limited SQL support; designed for specific use cases. https://cloud.google.com/bigtable"^^xsd:string ;
-        :url "https://cloud.google.com/bigtable"^^xsd:string ;
-        rdfs:label "Google BigTable" .
+    `# Google BigTable`
+    `:Google_BigTable rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Google ;`
+        `:ranking_on-db-engines 22^^xsd:integer ;`
+        `:strengths "High-throughput database for structured data, optimized for large workloads. https://cloud.google.com/bigtable"^^xsd:string ;`
+        `:weaknesses "Limited SQL support; designed for specific use cases. https://cloud.google.com/bigtable"^^xsd:string ;`
+        `:url "https://cloud.google.com/bigtable"^^xsd:string ;`
+        `rdfs:label "Google BigTable" .`
 
-    # AllegroGraph
-    :AllegroGraph rdf:type owl:NamedIndividual, :RDF_OWL ;
-        :has_Vendor :Franz_Inc ;
-        :ranking_on-db-engines 51^^xsd:integer ;
-        :strengths "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/"^^xsd:string ;
-        :weaknesses "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/"^^xsd:string ;
-        :url "https://franz.com"^^xsd:string ;
-        rdfs:label "AllegroGraph" .
-}
+    `# AllegroGraph`
+    `:AllegroGraph rdf:type owl:NamedIndividual, :RDF_OWL ;`
+        `:has_Vendor :Franz_Inc ;`
+        `:ranking_on-db-engines 51^^xsd:integer ;`
+        `:strengths "High-performance graph database with advanced reasoning and query capabilities. https://franz.com/"^^xsd:string ;`
+        `:weaknesses "Niche market focus; may not be suitable for general-purpose database needs. https://franz.com/"^^xsd:string ;`
+        `:url "https://franz.com"^^xsd:string ;`
+        `rdfs:label "AllegroGraph" .`
+`}`
 SPARQL Query: Second Chunk
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # ArangoDB
-    :ArangoDB rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :ArangoDB_Inc ;
-        :ranking_on-db-engines 49^^xsd:integer ;
-        :strengths "Multi-model database supporting graph, document, and key-value data. https://www.arangodb.com/"^^xsd:string ;
-        :weaknesses "Smaller community support compared to major NoSQL players. https://www.arangodb.com/"^^xsd:string ;
-        :url "https://www.arangodb.com/"^^xsd:string ;
-        rdfs:label "ArangoDB" .
+`INSERT DATA {`
+    `# ArangoDB`
+    `:ArangoDB rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :ArangoDB_Inc ;`
+        `:ranking_on-db-engines 49^^xsd:integer ;`
+        `:strengths "Multi-model database supporting graph, document, and key-value data. https://www.arangodb.com/"^^xsd:string ;`
+        `:weaknesses "Smaller community support compared to major NoSQL players. https://www.arangodb.com/"^^xsd:string ;`
+        `:url "https://www.arangodb.com/"^^xsd:string ;`
+        `rdfs:label "ArangoDB" .`
 
-    # Cassandra
-    :Cassandra rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 12^^xsd:integer ;
-        :strengths "Highly scalable and optimized for high write loads. https://cassandra.apache.org/"^^xsd:string ;
-        :weaknesses "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/"^^xsd:string ;
-        :url "https://cassandra.apache.org/"^^xsd:string ;
-        rdfs:label "Cassandra" .
+    `# Cassandra`
+    `:Cassandra rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 12^^xsd:integer ;`
+        `:strengths "Highly scalable and optimized for high write loads. https://cassandra.apache.org/"^^xsd:string ;`
+        `:weaknesses "Complex setup and maintenance; lacks advanced querying capabilities. https://cassandra.apache.org/"^^xsd:string ;`
+        `:url "https://cassandra.apache.org/"^^xsd:string ;`
+        `rdfs:label "Cassandra" .`
 
-    # CosmosDB
-    :CosmosDB rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :Microsoft ;
-        :ranking_on-db-engines 18^^xsd:integer ;
-        :strengths "Globally distributed multi-model database with strong availability. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;
-        :weaknesses "High pricing for large-scale deployments. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;
-        :url "https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;
-        rdfs:label "CosmosDB" .
-}
+    `# CosmosDB`
+    `:CosmosDB rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :Microsoft ;`
+        `:ranking_on-db-engines 18^^xsd:integer ;`
+        `:strengths "Globally distributed multi-model database with strong availability. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;`
+        `:weaknesses "High pricing for large-scale deployments. https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;`
+        `:url "https://azure.microsoft.com/en-us/services/cosmos-db/"^^xsd:string ;`
+        `rdfs:label "CosmosDB" .`
+`}`
 SPARQL Query: Third Chunk
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # Couchbase
-    :Couchbase rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :Couchbase_Inc ;
-        :ranking_on-db-engines 27^^xsd:integer ;
-        :strengths "High performance with integrated caching; suitable for real-time applications. https://www.couchbase.com/"^^xsd:string ;
-        :weaknesses "Complex setup and maintenance; may require significant resources for scaling. https://www.couchbase.com/"^^xsd:string ;
-        :url "https://www.couchbase.com/"^^xsd:string ;
-        rdfs:label "Couchbase" .
+`INSERT DATA {`
+    `# Couchbase`
+    `:Couchbase rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :Couchbase_Inc ;`
+        `:ranking_on-db-engines 27^^xsd:integer ;`
+        `:strengths "High performance with integrated caching; suitable for real-time applications. https://www.couchbase.com/"^^xsd:string ;`
+        `:weaknesses "Complex setup and maintenance; may require significant resources for scaling. https://www.couchbase.com/"^^xsd:string ;`
+        `:url "https://www.couchbase.com/"^^xsd:string ;`
+        `rdfs:label "Couchbase" .`
 
-    # DynamoDB
-    :DynamoDB rdf:type owl:NamedIndividual, :Key_Value ;
-        :has_Vendor :Amazon ;
-        :ranking_on-db-engines 15^^xsd:integer ;
-        :strengths "Fast and fully managed key-value and document database for internet-scale applications. https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        :weaknesses "Limited querying capabilities compared to traditional databases. https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        :url "https://aws.amazon.com/dynamodb/"^^xsd:string ;
-        rdfs:label "DynamoDB" .
+    `# DynamoDB`
+    `:DynamoDB rdf:type owl:NamedIndividual, :Key_Value ;`
+        `:has_Vendor :Amazon ;`
+        `:ranking_on-db-engines 15^^xsd:integer ;`
+        `:strengths "Fast and fully managed key-value and document database for internet-scale applications. https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `:weaknesses "Limited querying capabilities compared to traditional databases. https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `:url "https://aws.amazon.com/dynamodb/"^^xsd:string ;`
+        `rdfs:label "DynamoDB" .`
 
-    # GraphDB
-    :GraphDB rdf:type owl:NamedIndividual, :RDF_OWL ;
-        :has_Vendor :Ontotext ;
-        :ranking_on-db-engines 55^^xsd:integer ;
-        :strengths "Semantic graph database optimized for linked data and RDF/OWL operations. https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        :weaknesses "Limited scalability for very large datasets. https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        :url "https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        rdfs:label "GraphDB" .
-}
+    `# GraphDB`
+    `:GraphDB rdf:type owl:NamedIndividual, :RDF_OWL ;`
+        `:has_Vendor :Ontotext ;`
+        `:ranking_on-db-engines 55^^xsd:integer ;`
+        `:strengths "Semantic graph database optimized for linked data and RDF/OWL operations. https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `:weaknesses "Limited scalability for very large datasets. https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `:url "https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `rdfs:label "GraphDB" .`
+`}`
 This covers the first nine instances. Let me know if I should proceed with the rest in additional chunks.
 
 **I said:**
@@ -1172,113 +1172,113 @@ SPARQL Query: Fourth Chunk
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # HBase
-    :HBase rdf:type owl:NamedIndividual, :Columnar ;
-        :has_Vendor :Apache ;
-        :ranking_on-db-engines 20^^xsd:integer ;
-        :strengths "Scalable and designed for big data workloads. https://hbase.apache.org/"^^xsd:string ;
-        :weaknesses "Limited SQL support and requires expertise in distributed systems. https://hbase.apache.org/"^^xsd:string ;
-        :url "https://hbase.apache.org/"^^xsd:string ;
-        rdfs:label "HBase" .
+`INSERT DATA {`
+    `# HBase`
+    `:HBase rdf:type owl:NamedIndividual, :Columnar ;`
+        `:has_Vendor :Apache ;`
+        `:ranking_on-db-engines 20^^xsd:integer ;`
+        `:strengths "Scalable and designed for big data workloads. https://hbase.apache.org/"^^xsd:string ;`
+        `:weaknesses "Limited SQL support and requires expertise in distributed systems. https://hbase.apache.org/"^^xsd:string ;`
+        `:url "https://hbase.apache.org/"^^xsd:string ;`
+        `rdfs:label "HBase" .`
 
-    # MongoDB
-    :MongoDB rdf:type owl:NamedIndividual, :Document ;
-        :has_Vendor :MongoDB_Inc ;
-        :ranking_on-db-engines 5^^xsd:integer ;
-        :strengths "Flexible schema design, high scalability, and strong community support. https://www.mongodb.com/"^^xsd:string ;
-        :weaknesses "Lacks support for complex transactions; potential consistency issues in certain scenarios. https://www.mongodb.com/"^^xsd:string ;
-        :url "https://www.mongodb.com/"^^xsd:string ;
-        rdfs:label "MongoDB" .
+    `# MongoDB`
+    `:MongoDB rdf:type owl:NamedIndividual, :Document ;`
+        `:has_Vendor :MongoDB_Inc ;`
+        `:ranking_on-db-engines 5^^xsd:integer ;`
+        `:strengths "Flexible schema design, high scalability, and strong community support. https://www.mongodb.com/"^^xsd:string ;`
+        `:weaknesses "Lacks support for complex transactions; potential consistency issues in certain scenarios. https://www.mongodb.com/"^^xsd:string ;`
+        `:url "https://www.mongodb.com/"^^xsd:string ;`
+        `rdfs:label "MongoDB" .`
 
-    # MySQL
-    :MySQL rdf:type owl:NamedIndividual, :Relational ;
-        :has_Vendor :Oracle_Corporation ;
-        :ranking_on-db-engines 2^^xsd:integer ;
-        :strengths "Reliable and widely used relational database with extensive community support. https://www.mysql.com/"^^xsd:string ;
-        :weaknesses "Lags behind in some enterprise features compared to PostgreSQL. https://www.mysql.com/"^^xsd:string ;
-        :url "https://www.mysql.com/"^^xsd:string ;
-        rdfs:label "MySQL" .
-}
+    `# MySQL`
+    `:MySQL rdf:type owl:NamedIndividual, :Relational ;`
+        `:has_Vendor :Oracle_Corporation ;`
+        `:ranking_on-db-engines 2^^xsd:integer ;`
+        `:strengths "Reliable and widely used relational database with extensive community support. https://www.mysql.com/"^^xsd:string ;`
+        `:weaknesses "Lags behind in some enterprise features compared to PostgreSQL. https://www.mysql.com/"^^xsd:string ;`
+        `:url "https://www.mysql.com/"^^xsd:string ;`
+        `rdfs:label "MySQL" .`
+`}`
 SPARQL Query: Fifth Chunk
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # Neo4j
-    :Neo4j rdf:type owl:NamedIndividual, :Property_Graph ;
-        :has_Vendor :Neo4j_Inc ;
-        :ranking_on-db-engines 21^^xsd:integer ;
-        :strengths "Leading graph database with robust querying capabilities for complex relational data. https://neo4j.com/"^^xsd:string ;
-        :weaknesses "Can be resource-intensive; may require specialized knowledge for optimization. https://neo4j.com/"^^xsd:string ;
-        :url "https://neo4j.com/"^^xsd:string ;
-        rdfs:label "Neo4j" .
+`INSERT DATA {`
+    `# Neo4j`
+    `:Neo4j rdf:type owl:NamedIndividual, :Property_Graph ;`
+        `:has_Vendor :Neo4j_Inc ;`
+        `:ranking_on-db-engines 21^^xsd:integer ;`
+        `:strengths "Leading graph database with robust querying capabilities for complex relational data. https://neo4j.com/"^^xsd:string ;`
+        `:weaknesses "Can be resource-intensive; may require specialized knowledge for optimization. https://neo4j.com/"^^xsd:string ;`
+        `:url "https://neo4j.com/"^^xsd:string ;`
+        `rdfs:label "Neo4j" .`
 
-    # Ontotext
-    :GraphDB rdf:type owl:NamedIndividual, :RDF_OWL ;
-        :has_Vendor :Ontotext ;
-        :ranking_on-db-engines 55^^xsd:integer ;
-        :strengths "Semantic graph database optimized for linked data and RDF/OWL operations. https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        :weaknesses "Limited scalability for very large datasets. https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        :url "https://www.ontotext.com/products/graphdb/"^^xsd:string ;
-        rdfs:label "GraphDB" .
+    `# Ontotext`
+    `:GraphDB rdf:type owl:NamedIndividual, :RDF_OWL ;`
+        `:has_Vendor :Ontotext ;`
+        `:ranking_on-db-engines 55^^xsd:integer ;`
+        `:strengths "Semantic graph database optimized for linked data and RDF/OWL operations. https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `:weaknesses "Limited scalability for very large datasets. https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `:url "https://www.ontotext.com/products/graphdb/"^^xsd:string ;`
+        `rdfs:label "GraphDB" .`
 
-    # Oracle
-    :Oracle rdf:type owl:NamedIndividual, :Relational ;
-        :has_Vendor :Oracle_Corporation ;
-        :ranking_on-db-engines 1^^xsd:integer ;
-        :strengths "Highly scalable and feature-rich RDBMS with extensive enterprise support. https://www.oracle.com/"^^xsd:string ;
-        :weaknesses "Complex licensing model and high costs. https://www.oracle.com/"^^xsd:string ;
-        :url "https://www.oracle.com/"^^xsd:string ;
-        rdfs:label "Oracle" .
-}
+    `# Oracle`
+    `:Oracle rdf:type owl:NamedIndividual, :Relational ;`
+        `:has_Vendor :Oracle_Corporation ;`
+        `:ranking_on-db-engines 1^^xsd:integer ;`
+        `:strengths "Highly scalable and feature-rich RDBMS with extensive enterprise support. https://www.oracle.com/"^^xsd:string ;`
+        `:weaknesses "Complex licensing model and high costs. https://www.oracle.com/"^^xsd:string ;`
+        `:url "https://www.oracle.com/"^^xsd:string ;`
+        `rdfs:label "Oracle" .`
+`}`
 SPARQL Query: Sixth Chunk
 sparql
 Copy
 Edit
-PREFIX : <http://example.com/database#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`PREFIX : <http://example.com/database#>`
+`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+`PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
+`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
-INSERT DATA {
-    # PostgreSQL
-    :PostgreSQL rdf:type owl:NamedIndividual, :Relational ;
-        :has_Vendor :PostgreSQL_Community ;
-        :ranking_on-db-engines 4^^xsd:integer ;
-        :strengths "Open-source RDBMS with extensive features and strong community support. https://www.postgresql.org/"^^xsd:string ;
-        :weaknesses "Performance may lag under extremely high workloads. https://www.postgresql.org/"^^xsd:string ;
-        :url "https://www.postgresql.org/"^^xsd:string ;
-        rdfs:label "PostgreSQL" .
+`INSERT DATA {`
+    `# PostgreSQL`
+    `:PostgreSQL rdf:type owl:NamedIndividual, :Relational ;`
+        `:has_Vendor :PostgreSQL_Community ;`
+        `:ranking_on-db-engines 4^^xsd:integer ;`
+        `:strengths "Open-source RDBMS with extensive features and strong community support. https://www.postgresql.org/"^^xsd:string ;`
+        `:weaknesses "Performance may lag under extremely high workloads. https://www.postgresql.org/"^^xsd:string ;`
+        `:url "https://www.postgresql.org/"^^xsd:string ;`
+        `rdfs:label "PostgreSQL" .`
 
-    # Redis
-    :Redis rdf:type owl:NamedIndividual, :Key_Value ;
-        :has_Vendor :Redis_Labs ;
-        :ranking_on-db-engines 6^^xsd:integer ;
-        :strengths "Extremely fast in-memory data store; supports various data structures. https://redis.io/"^^xsd:string ;
-        :weaknesses "Data persistence can be challenging; limited querying capabilities compared to traditional databases. https://redis.io/"^^xsd:string ;
-        :url "https://redis.io/"^^xsd:string ;
-        rdfs:label "Redis" .
+    `# Redis`
+    `:Redis rdf:type owl:NamedIndividual, :Key_Value ;`
+        `:has_Vendor :Redis_Labs ;`
+        `:ranking_on-db-engines 6^^xsd:integer ;`
+        `:strengths "Extremely fast in-memory data store; supports various data structures. https://redis.io/"^^xsd:string ;`
+        `:weaknesses "Data persistence can be challenging; limited querying capabilities compared to traditional databases. https://redis.io/"^^xsd:string ;`
+        `:url "https://redis.io/"^^xsd:string ;`
+        `rdfs:label "Redis" .`
 
-    # Snowflake
-    :Snowflake rdf:type owl:NamedIndividual, :Distributed_Relational ;
-        :has_Vendor :Snowflake_Inc ;
-        :ranking_on-db-engines 7^^xsd:integer ;
-        :strengths "Cloud-native data platform with seamless scaling and advanced analytics features. https://www.snowflake.com/"^^xsd:string ;
-        :weaknesses "Dependency on cloud infrastructure; potential latency issues with large data transfers. https://www.snowflake.com/"^^xsd:string ;
-        :url "https://www.snowflake.com/"^^xsd:string ;
-        rdfs:label "Snowflake" .
-}
+    `# Snowflake`
+    `:Snowflake rdf:type owl:NamedIndividual, :Distributed_Relational ;`
+        `:has_Vendor :Snowflake_Inc ;`
+        `:ranking_on-db-engines 7^^xsd:integer ;`
+        `:strengths "Cloud-native data platform with seamless scaling and advanced analytics features. https://www.snowflake.com/"^^xsd:string ;`
+        `:weaknesses "Dependency on cloud infrastructure; potential latency issues with large data transfers. https://www.snowflake.com/"^^xsd:string ;`
+        `:url "https://www.snowflake.com/"^^xsd:string ;`
+        `rdfs:label "Snowflake" .`
+`}`
 This completes the queries for all instances from the provided list. Let me know if further refinement is needed!
 
 **I said:**
